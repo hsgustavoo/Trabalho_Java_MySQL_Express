@@ -1,0 +1,27 @@
+{
+    "name": "desafio-backend",
+    "version": "1.0.0",
+    "description": "Desafio Back-end com Express e MySQL",
+    "main": "app.js",
+    "scripts": {
+        "start": "node app.js",
+        "dev": "nodemon app.js",
+        "lint": "eslint .",
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "dependencies": {
+        "cookie-parser": "^1.4.6",
+        "debug": "^4.3.4",
+        "dotenv": "^16.0.3",
+        "express": "^4.18.2",
+        "http-errors": "^2.0.0",
+        "morgan": "^1.10.0",
+        "mysql2": "^3.2.0",
+        "pug": "^3.0.2"
+    },
+    "devDependencies": {
+        "eslint": "^8.57.0",
+        "eslint-config-google": "^0.14.0",
+        "nodemon": "^3.1.0"
+    }
+}

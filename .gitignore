@@ -1,0 +1,10 @@
+# Ignorar arquivos do sistema/OneDrive
+.DS_Store
+Thumbs.db
+*.log
+.env
+node_modules/
+
+# Ignorar arquivos específicos do Windows/VSCode
+.vscode/
+.idea/

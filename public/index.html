@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciador de Clientes e Produtos</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Gerenciador</h1>
+        
+        <div class="tabs">
+            <button class="tab-button active" data-tab="clientes">Clientes</button>
+            <button class="tab-button" data-tab="produtos">Produtos</button>
+        </div>
+        
+        <div id="clientes" class="tab-content active">
+            <h2>Clientes</h2>
+            <div class="form-container">
+                <input type="text" id="cliente-nome" placeholder="Nome">
+                <input type="text" id="cliente-sobrenome" placeholder="Sobrenome">
+                <input type="email" id="cliente-email" placeholder="Email">
+                <input type="number" id="cliente-idade" placeholder="Idade">
+                <button id="add-cliente">Adicionar Cliente</button>
+            </div>
+            <div id="clientes-list" class="items-list"></div>
+        </div>
+        
+        <div id="produtos" class="tab-content">
+            <h2>Produtos</h2>
+            <div class="form-container">
+                <input type="text" id="produto-nome" placeholder="Nome">
+                <input type="text" id="produto-descricao" placeholder="Descrição">
+                <input type="number" id="produto-preco" placeholder="Preço" step="0.01">
+                <button id="add-produto">Adicionar Produto</button>
+            </div>
+            <div id="produtos-list" class="items-list"></div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
